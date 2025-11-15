@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Session 1: Media Analysis Guide - Terminale AMC</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.05em;
+            margin-bottom: 20px;
+        }
+
+        .objectives {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+
+        .objectives h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .objectives ul {
+            margin-left: 20px;
+        }
+
+        .objectives li {
+            margin-bottom: 6px;
+        }
+
+        .article-frame {
+            width: 100%;
+            height: 550px;
+            border: 3px solid #667eea;
+            border-radius: 10px;
+            margin: 20px 0;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .section h3 {
+            color: #764ba2;
+            margin: 20px 0 12px 0;
+            font-size: 1.3em;
+        }
+
+        .highlight-box {
+            background: #fff9e6;
+            border-left: 5px solid #ffc107;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+
+        .highlight-box h4 {
+            color: #f57c00;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .highlight-box h4::before {
+            content: "💡";
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+
+        .tips-section {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 18px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        .tips-section h4 {
+            color: #2d3748;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .tips-section ul {
+            margin-left: 20px;
+        }
+
+        .tips-section li {
+            margin-bottom: 8px;
+            color: #2d3748;
+        }
+
+        .tips-section p {
+            margin-bottom: 10px;
+        }
+
+        .example-box {
+            background: white;
+            border-left: 5px solid #667eea;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .step-indicator {
+            background: white;
+            border-radius: 10px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-around;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .step-item {
+            text-align: center;
+            flex: 1;
+        }
+
+        .step-label {
+            font-size: 0.9em;
+            color: #666;
+            font-weight: 600;
+        }
+
+        strong {
+            color: #667eea;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .article-frame {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🗞️ Session 1: Critical Media Analysis Guide</h1>
+            <div class="subtitle">
+                <strong>Level:</strong> C1 | <strong>Class:</strong> Terminale AMC | <strong>Duration:</strong> 90 minutes
+            </div>
+            <div class="objectives">
+                <h3>📌 Today's Mission</h3>
+                <ul>
+                    <li>Learn to read <strong>beyond the facts</strong> and analyse <strong>how</strong> media shape perception</li>
+                    <li>Master <strong>transferable strategies</strong> for BAC document synthesis</li>
+                    <li>Understand: angle, framing, lexical choices, and tone</li>
+                </ul>
+            </div>
+            
+            <div style="background: #e3f2fd; border-left: 5px solid #2196f3; padding: 20px; border-radius: 8px; margin-top: 20px;">
+                <h3 style="color: #1565c0; margin-bottom: 10px;">💬 Important: This is Collaborative Work</h3>
+                <p style="color: #333; line-height: 1.7;">
+                    Your individual analysis will lead to a <strong>collegial exchange</strong> where the class will discuss findings together. 
+                    <strong>Everyone must participate and share their observations.</strong> Take clear notes so you can contribute 
+                    specific examples and insights to the group discussion. Your voice matters!
+                </p>
+            </div>
+        </header>
+
+        <div class="step-indicator">
+            <div class="step-item">
+                <div class="step-label">1️⃣ Source (15')</div>
+            </div>
+            <div class="step-item">
+                <div class="step-label">2️⃣ Angle (20')</div>
+            </div>
+            <div class="step-item">
+                <div class="step-label">3️⃣ Structure (20')</div>
+            </div>
+            <div class="step-item">
+                <div class="step-label">4️⃣ Lexicon (20')</div>
+            </div>
+            <div class="step-item">
+                <div class="step-label">5️⃣ Synthesis (15')</div>
+            </div>
+        </div>
+
+        <!-- Article -->
+        <div class="section">
+            <h2>📰 Your Article: The Washington Post</h2>
+            
+            <div style="background: #f8f9ff; padding: 25px; border-radius: 10px; border-left: 5px solid #667eea; margin: 20px 0;">
+                <div style="margin-bottom: 20px; padding-bottom: 15px; border-bottom: 2px solid #e0e7ff;">
+                    <h3 style="color: #1a1a1a; font-size: 1.8em; margin-bottom: 10px; line-height: 1.3;">
+                        White House studying cost of Greenland takeover, long in Trump's sights
+                    </h3>
+                    <p style="color: #666; font-size: 0.95em; margin-bottom: 5px;">
+                        <strong>Source:</strong> The Washington Post | <strong>Date:</strong> April 1, 2025
+                    </p>
+                    <p style="color: #666; font-size: 0.9em; font-style: italic;">
+                        By Leo Sands
+                    </p>
+                </div>
+                
+                <div style="line-height: 2; color: #333; font-size: 1.05em;">
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">1-3</span>
+                        The White House is preparing an estimate of what it would cost the federal government to control Greenland as a territory, according to three people with knowledge of the matter, the most concrete effort yet to turn President Donald Trump's desire to acquire the Danish island into actionable policy.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">4-6</span>
+                        While Trump's demands elicited international outrage and a rebuke from Denmark, White House officials have in recent weeks taken steps to determine the financial ramifications of Greenland becoming a U.S. territory, including the cost of providing government services for its 58,000 residents, the people said.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">7-9</span>
+                        At the White House budget office, staff have sought to understand the potential cost to maintain Greenland if it were acquired, two of the people said. They are also trying to assess how much revenue the U.S. Treasury could derive from Greenland's natural resources.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">10-11</span>
+                        One option being considered is to offer the Greenland government a better deal than the Danes, who currently subsidize services on the island to the tune of about $600 million a year, according to one of the people familiar with the discussions.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">12</span>
+                        "This is a lot higher than that," the official said. "The point is, 'We'll pay you more than Denmark does.'"
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">13-15</span>
+                        The internal planning suggests that the administration's ambitions to acquire Greenland go beyond the president's musings and are beginning to be reflected in government policy. Trump's interest in wresting control of the island from a NATO ally has set off shock and disbelief in Copenhagen, which has repeatedly offered openness to the idea of Washington increasing its military and economic presence in Greenland without changing territorial boundaries.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">16-17</span>
+                        Danish Prime Minister Mette Frederiksen is planning a three-day visit to the island starting Wednesday at the invitation of Greenland's new government — in part to demonstrate Denmark's commitment to deepening ties with the territory.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">18-19</span>
+                        A senior White House official said the administration is currently analyzing the estimated cost of acquiring Greenland, including factoring in the cost of providing government services to its citizens. Budget officials are still working to determine what that cost could be, according to the White House official.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">20-21</span>
+                        "There is a discussion about what would be the cost-benefit to the United States of America if we were to acquire Greenland," the official told The Post. "What would it cost us to maintain Greenland as a United States territory?"
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">22-23</span>
+                        The official said the estimates are contingent on "whether the Greenlanders will vote" and whether they will support the proposal. "If we acquire it, how much will it cost us to take care of these people under our Arctic umbrella?"
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">24-26</span>
+                        Trump has eyed control of Greenland as a strategic win for the United States, both because of its mineral resources and also because of its strategic location. Poised at a crucial chokepoint between the Arctic and Atlantic Oceans, it is near sea lanes that are important for shipping and also military travel, including the submarines that are a crucial way for countries that possess nuclear weapons to project their power.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">27-28</span>
+                        But it's still not at the top of the list of national security issues, the White House official cautioned, describing the acquisition of Greenland as a "bonus play" to come after ending the war between Russia and Ukraine, securing peace in Israel and Gaza and deterring Iran — all agenda items for this year.
+                    </p>
+                    
+                    <p style="margin-bottom: 15px;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">29-30</span>
+                        Vice President JD Vance became the highest-ranking U.S. official ever to visit Greenland last week, traveling to a U.S. military base there with national security adviser Michael Waltz and second lady Usha Vance. He ripped into Denmark's stewardship of the vast island territory and said that Washington would be a better partner.
+                    </p>
+                    
+                    <p style="margin-bottom: 0;">
+                        <span style="color: #999; font-size: 0.85em; margin-right: 10px; font-weight: 600;">31-32</span>
+                        "We must not be shaken," Greenland Prime Minister Jens-Frederik Nielsen wrote Sunday on Facebook. He took office on Friday following an election in which Trump's designs for Greenland played a major role. "We must not act out of fear. We must respond with peace, dignity and unity. And it is through these values that we must clearly and calmly show the American president that Greenland is ours."
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="section">
+            <h2>1️⃣ Understanding the Source (15 minutes)</h2>
+
+            <div class="highlight-box">
+                <h4>Why This Matters for the BAC</h4>
+                <p>You cannot simply summarise facts. You must show you understand <strong>HOW</strong> and <strong>WHY</strong> 
+                each source presents information differently. This starts with knowing <strong>who is speaking</strong>.</p>
+            </div>
+
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 10px; line-height: 1.6;"><strong style="color: white;">In your notebook, identify and note:</strong></p>
+                <ul style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li>Newspaper name, country, type (national/international, public/private)</li>
+                    <li>What is this newspaper's reputation? Political leaning?</li>
+                    <li>Target audience: Who reads this? (educated elite? general public?)</li>
+                    <li>Potential bias: What perspective might this newspaper have?</li>
+                    <li>Why is this story newsworthy NOW?</li>
+                </ul>
+            </div>
+
+            <div class="tips-section">
+                <h4>🔍 How to Do It:</h4>
+                <ul>
+                    <li><strong>Basic info:</strong> Look at the masthead and byline</li>
+                    <li><strong>Reputation:</strong> What do you know about The Washington Post? (investigative journalism, Watergate, owned by Jeff Bezos)</li>
+                    <li><strong>Audience:</strong> Think about who subscribes to major US newspapers</li>
+                    <li><strong>Context:</strong> Consider news values (impact, conflict, prominence, novelty, timeliness)</li>
+                </ul>
+            </div>
+
+            <div class="example-box">
+                <strong>Tip:</strong> The Washington Post is a major US newspaper. Think about how an American newspaper 
+                might frame this story differently than a Danish or European one.
+            </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="section">
+            <h2>2️⃣ Identifying the Angle & Framing (20 minutes)</h2>
+
+            <div class="highlight-box">
+                <h4>Critical Distinction</h4>
+                <p><strong>Topic</strong> = WHAT (Trump wants Greenland)<br>
+                <strong>Angle</strong> = HOW it's presented (serious policy? diplomatic crisis? economic move? controversial idea?)</p>
+            </div>
+
+            <h3>Step A: Determine the Purpose</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Decide: What is the article's main purpose?</strong></p>
+                <p style="color: white; margin-bottom: 10px; line-height: 1.6;">Check all that apply, then <strong style="color: white;">find ONE quotation</strong> that proves your answer:</p>
+                <ul style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li>☐ Inform (present facts neutrally)</li>
+                    <li>☐ Explain (provide context)</li>
+                    <li>☐ Analyse (examine causes/effects)</li>
+                    <li>☐ Persuade (express judgment)</li>
+                </ul>
+            </div>
+
+            <div class="tips-section">
+                <h4>🔍 How to Spot It:</h4>
+                <ul>
+                    <li><strong>Inform?</strong> → Uses "stated", "confirmed", "according to"</li>
+                    <li><strong>Explain?</strong> → Provides background and context</li>
+                    <li><strong>Analyse?</strong> → Examines implications and consequences</li>
+                    <li><strong>Persuade?</strong> → Uses "controversial", "surprisingly", "alleged"</li>
+                </ul>
+            </div>
+
+            <h3>Step B: Identify the Specific Angle</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; line-height: 1.6;"><strong style="color: white;">Write ONE sentence defining the angle:</strong></p>
+                <p style="color: white; margin-top: 12px; font-style: italic; line-height: 1.6;">"This article approaches Trump's Greenland interest primarily as..."</p>
+            </div>
+
+            <div class="tips-section">
+                <h4>Possible angles to consider:</h4>
+                <ul>
+                    <li><strong>Political:</strong> Focus on Trump's decision-making, presidential power</li>
+                    <li><strong>Diplomatic:</strong> Focus on international relations, Denmark's reaction</li>
+                    <li><strong>Economic:</strong> Focus on Greenland's resources, strategic value</li>
+                    <li><strong>Military/Security:</strong> Focus on Arctic strategy, geopolitical competition</li>
+                    <li><strong>Critical:</strong> Focus on the controversial or unusual nature</li>
+                </ul>
+            </div>
+
+            <h3>Step C: Analyse the Framing</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Answer these three questions with specific examples:</strong></p>
+                <ol style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li style="margin-bottom: 10px;">What is <strong style="color: white;">FOREGROUNDED</strong> (emphasised, highlighted)?</li>
+                    <li style="margin-bottom: 10px;">What is <strong style="color: white;">OMITTED or MINIMISED</strong> (missing, barely mentioned)?</li>
+                    <li>Find <strong style="color: white;">2 specific examples</strong> of how the journalist guides your interpretation (word choices, structural choices)</li>
+                </ol>
+            </div>
+
+            <div class="tips-section">
+                <h4>🔦 Where to Look:</h4>
+                <ul>
+                    <li><strong>Foregrounded?</strong> → Check headline, lead paragraph, repeated information</li>
+                    <li><strong>Omitted?</strong> → Think about missing perspectives (Danish voices? Greenlandic voices? criticism?)</li>
+                    <li><strong>Guidance?</strong> → Look at verb choices, adjectives, quote selection, paragraph order</li>
+                </ul>
+            </div>
+
+            <div class="example-box">
+                <strong>Example:</strong> If the headline says "White House studying cost of Greenland takeover" (factual, administrative) 
+                vs. "Trump's colonial ambitions shock Denmark" (evaluative, emotional) — same event, completely different framing!
+            </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="section">
+            <h2>3️⃣ Structure & Logical Progression (20 minutes)</h2>
+
+            <div class="highlight-box">
+                <h4>Why Structure Matters</h4>
+                <p>The <strong>opening</strong> shapes first impressions. The <strong>progression</strong> controls the narrative. 
+                The <strong>ending</strong> leaves a lasting message.</p>
+            </div>
+
+            <h3>Analyse the Three Parts</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Analyse and write notes on:</strong></p>
+                <ol style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li style="margin-bottom: 10px;"><strong style="color: white;">Lead (Opening):</strong> What information opens the article? What first impression does it create?</li>
+                    <li style="margin-bottom: 10px;"><strong style="color: white;">Development (Body):</strong> How does it progress? (chronological? thematic? analytical?)</li>
+                    <li><strong style="color: white;">Ending:</strong> How does it conclude? What final message does it leave?</li>
+                </ol>
+            </div>
+
+            <div class="tips-section">
+                <h4>📊 What to examine:</h4>
+                <ul>
+                    <li><strong>Opening strategy:</strong> Does it start with Trump's actions? White House plans? International reactions?</li>
+                    <li><strong>Progression:</strong> Does it follow a timeline? Build an argument? Present multiple perspectives?</li>
+                    <li><strong>Conclusion type:</strong> Neutral summary? Forward-looking? Quote from a key player?</li>
+                </ul>
+            </div>
+
+            <h3>Discourse Markers (Connectors)</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Find and analyse 5 connectors from the article:</strong></p>
+                <p style="color: white; margin-bottom: 10px; line-height: 1.6;">For each connector, note:</p>
+                <ul style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li>The connector word/phrase</li>
+                    <li>Its function (contrast? cause/effect? addition? concession? emphasis?)</li>
+                    <li>How it affects the tone or meaning</li>
+                </ul>
+            </div>
+
+            <div class="tips-section">
+                <h4>🔗 Types of connectors to look for:</h4>
+                <ul>
+                    <li><strong>Contrast:</strong> however, yet, nevertheless, by contrast, on the other hand</li>
+                    <li><strong>Cause/Effect:</strong> therefore, as a result, consequently, thus</li>
+                    <li><strong>Addition:</strong> moreover, furthermore, additionally, meanwhile</li>
+                    <li><strong>Concession:</strong> although, admittedly, while, despite</li>
+                    <li><strong>Emphasis:</strong> indeed, in fact, notably, significantly</li>
+                </ul>
+            </div>
+
+            <div class="example-box">
+                <strong>Example:</strong> "However" signals contrast and often introduces a limitation or counterargument, 
+                creating a more balanced or cautious tone. In the article, look for "While Trump's demands elicited international outrage..." — this "while" creates a concessive relationship.
+            </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="section">
+            <h2>4️⃣ Lexical & Stylistic Analysis (20 minutes)</h2>
+
+            <div class="highlight-box">
+                <h4>Reading Between the Lines</h4>
+                <p>This is where you move <strong>beyond the facts</strong>. Every word choice carries meaning. 
+                "Claimed" vs. "stated", "controversial" vs. "notable" — these shape how readers perceive events.</p>
+            </div>
+
+            <h3>Step A: Identify Lexical Fields</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Identify 3 dominant lexical fields:</strong></p>
+                <p style="color: white; margin-bottom: 10px; line-height: 1.6;">For each field:</p>
+                <ul style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li>Name the field (e.g., politics, security, diplomacy, business, conflict)</li>
+                    <li>List 4-5 specific examples from the text</li>
+                    <li>Explain what this emphasis reveals about the article's angle</li>
+                </ul>
+            </div>
+
+            <div class="tips-section">
+                <h4>📚 Possible lexical fields in this article:</h4>
+                <ul>
+                    <li><strong>Administration/Government:</strong> Words about official processes and institutions</li>
+                    <li><strong>Economics/Finance:</strong> Cost, budget, revenue, subsidize, money</li>
+                    <li><strong>Geopolitics/Strategy:</strong> Territory, control, strategic, military</li>
+                    <li><strong>Diplomacy:</strong> Negotiations, relations, allies, international</li>
+                </ul>
+            </div>
+
+            <h3>Step B: Objectivity vs. Evaluation</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Find and categorise:</strong></p>
+                <ul style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li style="margin-bottom: 10px;"><strong style="color: white;">5 FACTUAL expressions</strong> (neutral reporting verbs and phrases)</li>
+                    <li style="margin-bottom: 10px;"><strong style="color: white;">3 EVALUATIVE choices</strong> (words containing judgment or opinion)</li>
+                </ul>
+                <p style="color: white; margin-top: 12px; line-height: 1.6;"><strong style="color: white;">Then conclude:</strong> Does the article maintain objectivity or lean toward interpretation?</p>
+            </div>
+
+            <div class="tips-section">
+                <h4>⚖️ How to distinguish:</h4>
+                <ul>
+                    <li><strong>FACTUAL (neutral):</strong> "stated", "confirmed", "according to", "data shows", "announced", "said"</li>
+                    <li><strong>EVALUATIVE (judgment):</strong> "alleged", "controversial", "unexpected", "surprisingly", "claimed", "musings"</li>
+                </ul>
+            </div>
+
+            <div class="example-box">
+                <strong>Compare these from the article:</strong><br>
+                • "The White House is preparing an estimate" (factual, neutral)<br>
+                • "Trump's demands elicited international outrage" (evaluative — "outrage" shows judgment)<br>
+                • "shock and disbelief" (evaluative — emotional language)
+            </div>
+
+            <h3>Step C: Overall Tone</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Identify the dominant tone and justify with 2 quotations:</strong></p>
+                <ul style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li>☐ Strictly neutral / dispassionate</li>
+                    <li>☐ Mildly critical</li>
+                    <li>☐ Analytical / explanatory</li>
+                    <li>☐ Cautious / hedged</li>
+                    <li>☐ Bureaucratic / institutional</li>
+                    <li>☐ Engaged / advocacy-oriented</li>
+                </ul>
+            </div>
+
+            <div class="tips-section">
+                <h4>🎭 What creates tone?</h4>
+                <ul>
+                    <li><strong>Word choices:</strong> Look at adjectives and verbs</li>
+                    <li><strong>Sentence structure:</strong> Short and declarative vs. complex and hedged</li>
+                    <li><strong>Quote selection:</strong> Who gets quoted and how</li>
+                    <li><strong>Balance:</strong> Multiple perspectives vs. one-sided presentation</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- STEP 5 -->
+        <div class="section">
+            <h2>5️⃣ Synthesis & Key Takeaways (15 minutes)</h2>
+
+            <div class="highlight-box">
+                <h4>Bringing It All Together</h4>
+                <p>A synthesis is NOT a summary. You must <strong>connect</strong> your observations about source, angle, 
+                structure, and lexicon to show how they work together to construct a particular version of reality.</p>
+            </div>
+
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Write a mini-conclusion (100-120 words) that addresses:</strong></p>
+                <ol style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li style="margin-bottom: 8px;">What is the article's <strong style="color: white;">main angle</strong>?</li>
+                    <li style="margin-bottom: 8px;">What aspects does it <strong style="color: white;">highlight</strong>?</li>
+                    <li style="margin-bottom: 8px;">What does it <strong style="color: white;">downplay or omit</strong>?</li>
+                    <li style="margin-bottom: 8px;">What overall <strong style="color: white;">image</strong> of Trump and the geopolitical situation emerges?</li>
+                    <li>How does the source's <strong style="color: white;">background</strong> (US newspaper) influence this portrayal?</li>
+                </ol>
+            </div>
+
+            <div class="tips-section">
+                <h4>✍️ How to write a good synthesis:</h4>
+                <ul>
+                    <li><strong>DON'T just list facts</strong> ("The article says Trump wants Greenland...")</li>
+                    <li><strong>DO analyse HOW the message is constructed</strong> ("By foregrounding cost calculations and minimising international opposition, the article frames...")</li>
+                    <li><strong>Connect your observations:</strong> Link source + angle + lexicon to show the bigger picture</li>
+                    <li><strong>Use analytical language:</strong> "frames", "portrays", "emphasises", "constructs", "presents"</li>
+                </ul>
+            </div>
+
+            <h3>Transferable Methodology Recap</h3>
+            
+            <div style="background: #1e88e5; color: white; padding: 22px; border-radius: 10px; margin: 20px 0; box-shadow: 0 4px 12px rgba(30, 136, 229, 0.3); border-left: 5px solid #0d47a1;">
+                <h4 style="color: white; font-size: 1.25em; margin-bottom: 15px; font-weight: 600;">✍️ YOUR FINAL TASK:</h4>
+                <p style="color: white; font-size: 1.05em; margin-bottom: 12px; line-height: 1.6;"><strong style="color: white;">Complete these sentences based on what you learned today:</strong></p>
+                <ol style="margin-left: 20px; color: white; line-height: 1.7;">
+                    <li style="margin-bottom: 10px;">To analyse a factual article, you must first...</li>
+                    <li style="margin-bottom: 10px;">To identify the angle, you should look for...</li>
+                    <li style="margin-bottom: 10px;">To study the structure, you need to observe...</li>
+                    <li style="margin-bottom: 10px;">To evaluate lexical choices, you must distinguish...</li>
+                    <li>One key takeaway from this analysis is...</li>
+                </ol>
+            </div>
+
+            <div class="tips-section">
+                <h4>🎓 Remember for the BAC:</h4>
+                <ul>
+                    <li><strong>1. Always start with:</strong> Source identification (who? for whom? context? purpose?)</li>
+                    <li><strong>2. Find the angle:</strong> Look at what's emphasised, what's omitted, how headline + lead frame the story</li>
+                    <li><strong>3. Study structure:</strong> Observe progression, argumentative logic, role of discourse markers</li>
+                    <li><strong>4. Evaluate lexicon:</strong> Distinguish factual from evaluative language + identify connotations</li>
+                    <li><strong>5. Key lesson:</strong> Media don't just report reality — they <strong>construct</strong> it through form and language</li>
+                </ul>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 25px; border-radius: 15px; margin-top: 25px; text-align: center;">
+                <h3 style="color: white; margin-bottom: 15px;">✅ Session 1 Complete!</h3>
+                <p style="color: white;">You've developed essential analytical skills. In <strong>Session 2</strong>, 
+                you'll apply these strategies in a comparative analysis with a partner!</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
